@@ -1,0 +1,4 @@
+/.tools/
+/rh-map-deploy.tar.gz
+*.log
+/rh-map/.openai/

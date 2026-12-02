@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A map of the shortened proof of the Riemann hypothesis, following Michael Rubinstein's outline.">
+<title>Riemann Hypothesis Proof Map</title><link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="vendor/katex/katex.min.css"><link rel="stylesheet" href="map.css">
+<script defer src="vendor/katex/katex.min.js"></script><script type="module" src="map.js"></script>
+</head>
+<body>
+<header><a class="brand" href="./">Riemann Hypothesis Proof Map</a><button id="source-button">Rubinstein · v1.5</button></header>
+<main><div id="map" aria-label="Major steps of the proof"><svg id="connections" aria-hidden="true"></svg><div id="layers"></div></div><noscript>This map requires JavaScript. <a href="https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf">Read Rubinstein’s outline.</a></noscript></main>
+<dialog id="detail" aria-labelledby="detail-title"><div class="dialog-top"><span id="detail-ref"></span><button class="close" aria-label="Close details">Close <span aria-hidden="true">×</span></button></div><h1 id="detail-title"></h1><div id="detail-content"></div></dialog>
+<dialog id="sources" aria-labelledby="sources-title"><div class="dialog-top"><span>Sources</span><button class="close" aria-label="Close sources">Close <span aria-hidden="true">×</span></button></div><h1 id="sources-title">The shortened proof</h1>
+<p>Michael O. Rubinstein<br><a href="https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf" target="_blank" rel="noopener">An outline of the shortened proof of the Riemann Hypothesis</a><br><span class="muted">Version 1.5 · 27 November 2026</span></p>
+<p>This map selects the main implications in §§2–4 and §§9–14. Supporting results are placed below their conclusions. Parameter choices and background results are given in the cited sections.</p>
+<p>The outline proves the reduction from A, B and C, and sketches their proofs. It remains a working draft.</p>
+<h2>Formal reference</h2><p><a href="https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207/grh" target="_blank" rel="noopener">grh-lean · readable edition</a><br><code>72fead102f663d5c7a407964a13dc0cf9d977207</code></p>
+<p><a href="https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/GUIDE.md" target="_blank" rel="noopener">Reading guide</a><br><a href="https://math.mit.edu/~drew/shortgrh/" target="_blank" rel="noopener">Andrew Sutherland’s verification record</a></p>
+<p class="muted">The mathematical wording follows the outline; this map does not perform a new proof check.</p></dialog>
+</body></html>
