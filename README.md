@@ -1,8 +1,8 @@
 # Riemann Hypothesis Proof Map
 
-An interactive, top-down map of the argument: start with the Riemann hypothesis and follow its supporting results and assumptions. Advanced results are taken as inputs; the connecting deductions are explained in English with rendered mathematics.
+A top-down map of the Riemann hypothesis proof.
 
-[Open the map](https://prinwinter.github.io/rh-proof-map/)
+[[App]](https://prinwinter.github.io/rh-proof-map/)
 
 ## Source and scope
 
