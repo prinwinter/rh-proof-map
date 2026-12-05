@@ -59,3 +59,7 @@ main{max-width:none;padding:28px 36px 48px;margin:0}
 
 #detail{width:100%;border-left:0;padding:28px max(32px,calc((100% - 1120px)/2)) 48px}
 @media(max-width:620px){#detail{padding:22px 22px 40px}}
+
+.header-links{display:flex;align-items:center;gap:20px;flex-shrink:0}
+.repo-link{font-size:14px;color:var(--muted);text-decoration:none}
+.repo-link:hover{color:var(--green);text-decoration:underline}

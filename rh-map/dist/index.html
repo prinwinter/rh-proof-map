@@ -8,7 +8,7 @@
 <script defer src="vendor/katex/katex.min.js"></script><script type="module" src="map.js"></script>
 </head>
 <body>
-<header><a class="brand" href="./">Riemann Hypothesis Proof Map</a><button id="source-button">Rubinstein · v1.5</button></header>
+<header><a class="brand" href="./">Riemann Hypothesis Proof Map</a><nav class="header-links" aria-label="References"><button id="source-button">Rubinstein · v1.5</button><a class="repo-link" href="https://github.com/prinwinter/rh-proof-map" target="_blank" rel="noopener" aria-label="GitHub repository (opens in a new tab)">GitHub</a></nav></header>
 <main><p id="map-purpose">This map offers a top-down view of the argument: start with the Riemann hypothesis and trace the results and assumptions it depends on. Open a card to explore each step in more detail. Advanced results are taken as stated inputs, while the deductions connecting them are explained.</p><div id="map" aria-label="Major steps of the proof" aria-describedby="map-purpose"><svg id="connections" aria-hidden="true"></svg><div id="layers"></div></div><noscript>This map requires JavaScript. <a href="https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf">Read Rubinstein’s outline.</a></noscript></main>
 <dialog id="detail" aria-labelledby="detail-title"><div class="dialog-top"><span id="detail-ref"></span><button class="close" aria-label="Close details">Close <span aria-hidden="true">×</span></button></div><h1 id="detail-title"></h1><div id="detail-content"></div></dialog>
 <dialog id="sources" aria-labelledby="sources-title"><div class="dialog-top"><button class="close" aria-label="Close sources">Close <span aria-hidden="true">×</span></button></div><h1 id="sources-title">Source</h1>
